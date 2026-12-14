@@ -4,12 +4,7 @@
 
 ## 教訓如何變成規則
 
-```mermaid
-flowchart LR
-  V["回歸／E2E 驗證<br/>（拋棄式專案）"] --> L["lessons.md 現行節<br/>L-nn：只記通則"]
-  L -->|同類第 2 次出現<br/>或一次就造成功能落差| P[升格進 skill 規則檔]
-  P --> A[搬到歸檔節<br/>標註升格落點]
-```
+[[images/lessons-to-rules.png|教訓升格成規則的流程]]
 
 - 只記通則，不記實驗對象的專案名、程式碼或業務內容。
 - 例：sdd-harness 並行模式兩輪端到端驗證找出 L7–L26，修正後才 merge。

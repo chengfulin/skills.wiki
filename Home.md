@@ -7,23 +7,7 @@
 
 ## 全景
 
-```mermaid
-flowchart LR
-  subgraph 需求產線
-    SB[make-storyboard<br/>需求 → Story Board] -->|storyboard.md| MH[make-mockup-harness<br/>→ 互動 Mockup＋交接包]
-    MH -->|handoff/vN/| SH[sdd-harness<br/>→ 已驗證的程式碼]
-    BL[sdd-baseline<br/>憲章基線] -->|references/baseline/ 複製| SH
-  end
-  subgraph 寫作
-    TM[tech-mentor] -.寫作要求內嵌.-> SD[shallow-to-deep]
-    GC[git-commit]
-  end
-  subgraph 治理
-    RV[review-skill-design]
-  end
-  RV -.唯讀檢核.-> SH
-  FC[freeway-cms（棄用）]
-```
+[[images/overview.png|skills 全景：需求產線、寫作、治理]]
 
 ## Skills 一覽
 

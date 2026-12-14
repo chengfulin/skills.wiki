@@ -18,11 +18,7 @@
 
 起源於 Claude Community 的 [`eli5`](https://github.com/anthropics/claude-plugins-community/tree/main/eli5) skill（以極淺白的圖解說明主題，Apache 2.0 授權）。
 
-```mermaid
-flowchart LR
-  E[eli5<br/>給五歲小孩看的大圖] -->|視角改為資深帶 junior<br/>擴充成分層章節＋可展開細節| T[tech-mentor]
-  T -->|寫作要求內嵌| S[shallow-to-deep]
-```
+[[images/writing-skills-origin.png|寫作類 skill 的外部來源與改寫方向]]
 
 ## 設計重點
 

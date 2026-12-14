@@ -45,25 +45,11 @@ flowchart TB
 
 ## 步驟 8：實作階段
 
-### 依序模式（每個 user story）
+[[images/sdd-harness-implement.png|步驟 8 的閘門序列與並行模式的波次]]
 
-```mermaid
-flowchart LR
-  A[impact-analyzer<br/>影響邊界] --> B[implementer<br/>限定邊界內實作] --> C[主對話<br/>越界檢查、勾 tasks] --> D[[feature-validator<br/>逐條驗收]] --> E[[code-reviewer<br/>憲章＋漣漪]] --> F[commit<br/>codegraph sync]
-  D -.否決.-> B
-  E -.否決.-> B
-```
+- **依序模式**：每個 user story 依序過影響邊界 → 實作 → 越界檢查 → 驗收 → 審查 → commit；紅色兩個閘門的否決有效。
+- **並行模式**：條件是有 codegraph、估計加速 ≥1.5×、波次數不多於 phase 數。每個 phase 一條 lane，至多 3 個 implementer 各在自己的 git worktree 實作，合併後一起過閘門、一個波次一個 commit。
 
-### 並行模式（波次）
-
-條件：有 codegraph、估計加速 ≥1.5×、波次數不多於 phase 數。每個 phase 一條 lane，至多 3 個 implementer 各在自己的 git worktree 實作：
-
-```mermaid
-flowchart LR
-  L1["lane US1：T1 → T2（worktree）"] --> M[合併回專案根]
-  L2["lane US2：T3（worktree）"] --> M
-  M --> X[越界檢查] --> I[整合測試] --> R[[reviewer＋validator]] --> C[一個波次一個 commit]
-```
 
 **批次 vs 波次**（本 skill 自訂名詞）：
 

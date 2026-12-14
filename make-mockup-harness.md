@@ -28,13 +28,7 @@ flowchart LR
 
 ## 角色分工
 
-```mermaid
-flowchart TB
-  O["主對話（orchestrator）<br/>問使用者、審 build、發布 artifact"]
-  O -->|步驟 2| BW["mockup-brief-writer<br/>storyboard → brief"]
-  O -->|步驟 3 build request| BD["mockup-builder<br/>brief → index.html＋build.md"]
-  O -->|步驟 5，另一個 context| CK[["mockup-consistency-checker<br/>凍結版 vs storyboard，含 Chrome 操作驗證"]]
-```
+[[images/mockup-harness-roles.png|make-mockup-harness 的角色分工]]
 
 - subagent 不問使用者、不再派 subagent：問題整理成選項交回主對話轉問。
 - 主對話做過 mockup，就不能自己檢核它。

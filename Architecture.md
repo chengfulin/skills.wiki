@@ -10,13 +10,7 @@
 | **單發型** | `tech-mentor`（SKILL.md 只有 11 行）、`git-commit` | `SKILL.md`，最多附幾份格式規則 |
 | **orchestrator 型（harness）** | `make-mockup-harness`、`sdd-harness` | `SKILL.md`（指揮者）＋ `agents/`（subagent）＋ `references/`（按需讀）＋ `scripts/`（偵測階段、安裝、機械檢查） |
 
-```mermaid
-flowchart LR
-  S[SKILL.md<br/>主對話＝指揮者] -->|派工| A[agents/*.md<br/>獨立 context 的 subagent]
-  S -->|Read，按步驟| R[references/*.md]
-  S -->|Bash| X[scripts/*.sh, *.py]
-  S --> J[(狀態檔 .json<br/>＝可續跑)]
-```
+[[images/skill-anatomy.png|單發型與 orchestrator 型 skill 的組成]]
 
 ### 為什麼要分兩種體型？
 
@@ -32,17 +26,7 @@ flowchart LR
 skill 之間的連接點是**檔案**，不是互相呼叫：storyboard.md、交接包的 `AGENTS.md`／`index.md`、憲章基線的 `manifest.json`。
 唯一的執行期相依是「以 Read 讀另一個 skill 的 SKILL.md 照做」（make-mockup-harness 步驟 1、6 讀 make-storyboard）與 install.sh 的順帶安裝。
 
-```mermaid
-flowchart LR
-  SB[make-storyboard] -->|storyboard.md| MH[make-mockup-harness]
-  MH -->|Read 照做| SB
-  MH -->|handoff/vN/| SH[sdd-harness]
-  SH -.->|handback-to-sa.md| MH
-  BL[sdd-baseline] -->|references/baseline/ 複製| SH
-  E[外部：eli5 plugin] -.改寫.-> TM[tech-mentor]
-  E -.要求內嵌.-> SD[shallow-to-deep]
-  TM -.要求內嵌.-> SD
-```
+[[images/skill-dependencies.png|skill 之間的相依：以檔案契約銜接]]
 
 ### install.sh 處理哪些相依
 
@@ -62,23 +46,7 @@ SDD 專用的轉接規則移到 sdd-harness 的 `references/source-package.md`�
 
 ## 3. 端到端流程：從 PM 的一句話到 commit
 
-```mermaid
-flowchart TB
-  subgraph SA["SA 端：make-mockup-harness"]
-    direction LR
-    m1[1 Story Board] --> m2[2 Design Brief] --> m3[3 製作 mockup] --> m4[4 凍結] --> m5[[5 一致性檢核]]
-    m5 -.->|6 回饋回寫、升版| m1
-    m5 --> m7[7 交接開發]
-  end
-  subgraph DEV["開發端：sdd-harness"]
-    direction LR
-    s2[2 憲章] --> s3[3 規格] --> s4[4 釐清] --> s5[5 計畫] --> s6[6 任務] --> s7[7 分析] --> s8[[8 實作＋驗收]]
-    s8 -.-> s9[9 變更流程]
-  end
-  m7 -->|handoff/vN/ 放進開發 repo| s3
-  s8 -.->|handback-to-sa.md| m1
-  BL[sdd-baseline] --> s2
-```
+[[images/end-to-end-flow.png|端到端流程：SA 端到開發端]]
 
 - **人拍板**：mockup 的 artifact 留言；sdd-harness 步驟 3／4／5／7 的導覽簡報 review 閘門。
 - **獨立驗收**（雙框）：SA 端 `mockup-consistency-checker`；開發端 `sdd-feature-validator` ＋ `sdd-code-reviewer`。

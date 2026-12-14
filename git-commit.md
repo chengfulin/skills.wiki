@@ -11,10 +11,7 @@
 
 演化自 Angular 的 [Commit Message Guideline](https://github.com/angular/angular/blob/main/contributing-docs/commit-message-guidelines.md)，再依個人規範調整語言與安全規則。
 
-```mermaid
-flowchart LR
-  A[Angular Commit Message Guideline] -->|＋繁中、安全規則、拆 commit| G[git-commit]
-```
+[[images/writing-skills-origin.png|寫作類 skill 的外部來源與改寫方向]]
 
 ## 組成
 

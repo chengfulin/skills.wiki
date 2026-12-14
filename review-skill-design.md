@@ -26,15 +26,7 @@
 
 ## 流程
 
-```mermaid
-flowchart LR
-  O[主對話<br/>解析目標、派工、彙整] --> R1["reviewer（opus）<br/>對象 A"]
-  O --> R2["reviewer（opus）<br/>對象 B"]
-  R1 -->|報告| J1[["judge（opus）<br/>自己重讀檔案、逐條裁決"]]
-  R2 -->|報告| J2[["judge（opus）"]]
-  J1 --> F[最終報告：只列 judge 確認的建議<br/>不一致者另列給使用者裁決]
-  J2 --> F
-```
+[[images/review-skill-design-flow.png|reviewer 與 judge 交叉把關流程]]
 
 | 角色 | 做什麼 |
 | --- | --- |

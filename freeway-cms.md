@@ -15,12 +15,7 @@
 
 功能本身可用，棄用原因是**執行環境與資料來源衝突**：
 
-```mermaid
-flowchart LR
-  App[手機 Claude App] --> Cloud["雲端主機<br/>執行 freeway_cms.py"]
-  Cloud -->|connection reset| T[tisvcloud.freeway.gov.tw]
-  Cloud -.可連線，需 token.-> TDX[TDX 運輸資料流通服務]
-```
+[[images/freeway-cms-deprecation.png|執行環境與資料來源的衝突]]
 
 預期使用情境是手機 Claude App，而 App 的 skill 在雲端主機執行；資料來源會切斷國外與雲端主機的連線。
 後續改以 Web 前端應用實作，不在本 repo 範圍。腳本在台灣網路的本機仍可使用。
