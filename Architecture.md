@@ -64,13 +64,13 @@ SDD 專用的轉接規則移到 sdd-harness 的 `references/source-package.md`�
 
 ```mermaid
 flowchart TB
-  subgraph SA 端：make-mockup-harness
+  subgraph SA["SA 端：make-mockup-harness"]
     direction LR
     m1[1 Story Board] --> m2[2 Design Brief] --> m3[3 製作 mockup] --> m4[4 凍結] --> m5[[5 一致性檢核]]
-    m5 -.6 回饋回寫、升版.-> m1
+    m5 -.->|6 回饋回寫、升版| m1
     m5 --> m7[7 交接開發]
   end
-  subgraph 開發端：sdd-harness
+  subgraph DEV["開發端：sdd-harness"]
     direction LR
     s2[2 憲章] --> s3[3 規格] --> s4[4 釐清] --> s5[5 計畫] --> s6[6 任務] --> s7[7 分析] --> s8[[8 實作＋驗收]]
     s8 -.-> s9[9 變更流程]
