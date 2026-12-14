@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" color="#0c0d0e" viewBox="0 0 900 215" role="img" aria-label="make-storyboard 的上下游">
+<defs><marker id="x4a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="currentColor"/></marker></defs>
+<g font-family="Inter,Noto Sans TC,sans-serif" font-size="13" fill="currentColor">
+<rect x="20" y="70" width="150" height="48" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="95" y="99" text-anchor="middle">PM／客戶需求</text>
+<rect x="250" y="62" width="170" height="64" rx="4" fill="#e8251a"/><text x="335" y="88" text-anchor="middle" font-weight="700" fill="#fff">Story Board</text><text x="335" y="108" text-anchor="middle" font-size="12" fill="#fff">US-nn 穩定編號</text>
+<rect x="500" y="40" width="150" height="44" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="575" y="67" text-anchor="middle">Design Brief</text>
+<rect x="720" y="40" width="160" height="44" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="800" y="67" text-anchor="middle">互動 Mockup</text>
+<rect x="500" y="130" width="150" height="44" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="575" y="157" text-anchor="middle">mockups/v&lt;N&gt;</text>
+<line x1="170" y1="94" x2="248" y2="94" stroke="currentColor" stroke-width="1.5" marker-end="url(#x4a)"/><text x="209" y="86" text-anchor="middle" font-size="12">new</text>
+<line x1="420" y1="80" x2="498" y2="62" stroke="currentColor" stroke-width="1.5" marker-end="url(#x4a)"/><text x="436" y="60" text-anchor="middle" font-size="12">引用 US-nn</text>
+<line x1="420" y1="110" x2="498" y2="150" stroke="currentColor" stroke-width="1.5" marker-end="url(#x4a)"/><text x="452" y="146" text-anchor="end" font-size="12">版本號對齊</text>
+<line x1="650" y1="62" x2="718" y2="62" stroke="currentColor" stroke-width="1.5" marker-end="url(#x4a)"/>
+<polyline points="800,84 800,196 335,196 335,128" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="5 3" marker-end="url(#x4a)"/>
+<text x="700" y="190" text-anchor="middle" font-size="12">客戶回饋 → revise 升版</text>
+</g></svg>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" color="#0c0d0e" viewBox="0 0 900 230" role="img" aria-label="make-mockup-harness 的角色分工：主對話指揮，brief-writer 推導、builder 產出、checker 獨立檢核">
+<defs><marker id="c5a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="currentColor"/></marker></defs>
+<g font-family="Inter,Noto Sans TC,sans-serif" font-size="13" fill="currentColor">
+<rect x="330" y="20" width="240" height="54" rx="4" fill="#e8251a"/>
+<text x="450" y="44" text-anchor="middle" font-weight="700" fill="#fff">主對話（orchestrator）</text><text x="450" y="62" text-anchor="middle" font-size="12" fill="#fff">問使用者、審 build、發布 artifact</text>
+<rect x="20" y="140" width="230" height="64" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="135" y="164" text-anchor="middle" font-weight="700">mockup-brief-writer</text><text x="135" y="184" text-anchor="middle" font-size="12">storyboard → brief（步驟 2）</text>
+<rect x="335" y="140" width="230" height="64" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="450" y="164" text-anchor="middle" font-weight="700">mockup-builder</text><text x="450" y="184" text-anchor="middle" font-size="12">brief → index.html（步驟 3）</text>
+<rect x="650" y="140" width="230" height="64" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="765" y="164" text-anchor="middle" font-weight="700">consistency-checker</text><text x="765" y="184" text-anchor="middle" font-size="12">凍結版 vs storyboard（步驟 5）</text>
+<line x1="380" y1="74" x2="160" y2="138" stroke="currentColor" stroke-width="1.5" marker-end="url(#c5a)"/>
+<line x1="450" y1="74" x2="450" y2="138" stroke="currentColor" stroke-width="1.5" marker-end="url(#c5a)"/>
+<line x1="520" y1="74" x2="740" y2="138" stroke="currentColor" stroke-width="1.5" marker-end="url(#c5a)"/>
+<text x="210" y="100" font-size="12">派工</text><text x="458" y="110" font-size="12">build request</text><text x="640" y="100" font-size="12">另一個 context</text>
+<text x="20" y="226" font-size="12">subagent 不問使用者、不再派 subagent：問題整理成選項交回主對話轉問。</text>
+</g></svg>

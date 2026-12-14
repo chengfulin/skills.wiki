@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" color="#0c0d0e" viewBox="0 0 900 330" role="img" aria-label="skill 相依圖：storyboard 與 mockup harness 以檔案交接給 sdd-harness，sdd-baseline 提供憲章副本">
+<defs><marker id="c2a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="currentColor"/></marker></defs>
+<g font-family="Inter,Noto Sans TC,sans-serif" font-size="13" fill="currentColor">
+<rect x="20" y="40" width="170" height="56" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="105" y="64" text-anchor="middle" font-weight="700">make-storyboard</text><text x="105" y="84" text-anchor="middle" font-size="12">new／revise</text>
+<rect x="300" y="40" width="200" height="56" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="400" y="64" text-anchor="middle" font-weight="700">make-mockup-harness</text><text x="400" y="84" text-anchor="middle" font-size="12">3 個 subagent</text>
+<rect x="620" y="40" width="260" height="56" rx="4" fill="#e8251a"/>
+<text x="750" y="64" text-anchor="middle" font-weight="700" fill="#fff">sdd-harness</text><text x="750" y="84" text-anchor="middle" font-size="12" fill="#fff">6 個 subagent＋spec-kit</text>
+<line x1="298" y1="62" x2="192" y2="62" stroke="currentColor" stroke-width="1.5" marker-end="url(#c2a)"/>
+<text x="245" y="54" text-anchor="middle" font-size="12">Read 照做</text>
+<line x1="192" y1="80" x2="298" y2="80" stroke="currentColor" stroke-width="1.5" marker-end="url(#c2a)"/>
+<text x="245" y="98" text-anchor="middle" font-size="12">storyboard.md</text>
+<line x1="500" y1="68" x2="618" y2="68" stroke="currentColor" stroke-width="1.5" marker-end="url(#c2a)"/>
+<text x="560" y="60" text-anchor="middle" font-size="12">handoff/v&lt;N&gt;/</text>
+<path d="M620 90 C560 140 470 140 420 98" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="5 3" marker-end="url(#c2a)"/>
+<text x="520" y="148" text-anchor="middle" font-size="12">handback-to-sa.md</text>
+<rect x="640" y="180" width="220" height="56" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="750" y="204" text-anchor="middle" font-weight="700">sdd-baseline</text><text x="750" y="224" text-anchor="middle" font-size="12">decide／lookup／sync</text>
+<line x1="750" y1="180" x2="750" y2="98" stroke="currentColor" stroke-width="1.5" marker-end="url(#c2a)"/>
+<text x="758" y="146" font-size="12">references/baseline/ 複製</text>
+<rect x="20" y="200" width="150" height="44" rx="4" fill="none" stroke="currentColor"/><text x="95" y="227" text-anchor="middle">tech-mentor</text>
+<rect x="260" y="200" width="170" height="44" rx="4" fill="none" stroke="currentColor"/><text x="345" y="227" text-anchor="middle">shallow-to-deep</text>
+<line x1="170" y1="222" x2="258" y2="222" stroke="currentColor" stroke-dasharray="5 3" marker-end="url(#c2a)"/>
+<text x="214" y="214" text-anchor="middle" font-size="12">要求內嵌</text>
+<text x="95" y="268" text-anchor="middle" font-size="12">外部：eli5 plugin</text>
+<line x1="150" y1="260" x2="258" y2="236" stroke="currentColor" stroke-dasharray="5 3" marker-end="url(#c2a)"/>
+<rect x="20" y="284" width="420" height="36" rx="4" fill="none" stroke="currentColor"/>
+<text x="230" y="307" text-anchor="middle">review-skill-design：以任何 skill／agent 為檢核對象（唯讀）</text>
+<text x="470" y="307" font-size="12">git-commit：獨立，任何 repo 可用</text>
+</g></svg>

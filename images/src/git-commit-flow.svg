@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" color="#0c0d0e" viewBox="0 0 900 270" role="img" aria-label="git-commit 執行流程">
+<defs><marker id="x1a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="currentColor"/></marker></defs>
+<g font-family="Inter,Noto Sans TC,sans-serif" font-size="13" fill="currentColor">
+<rect x="20" y="98" width="140" height="48" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="90" y="118" text-anchor="middle" font-weight="700">檢查變更</text><text x="90" y="136" text-anchor="middle" font-size="12">status／diff／log</text>
+<polygon points="250,92 300,122 250,152 200,122" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="250" y="127" text-anchor="middle">有變更？</text>
+<rect x="190" y="196" width="120" height="40" rx="4" fill="none" stroke="currentColor" stroke-dasharray="4 3"/><text x="250" y="221" text-anchor="middle">告知無可提交</text>
+<polygon points="400,88 468,122 400,156 332,122" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="400" y="127" text-anchor="middle" font-size="12">已有 staged？</text>
+<rect x="500" y="40" width="170" height="40" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="585" y="65" text-anchor="middle">只 commit staged 部分</text>
+<rect x="500" y="164" width="170" height="40" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="585" y="189" text-anchor="middle">依主題分組（拆或合）</text>
+<rect x="700" y="164" width="180" height="40" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="790" y="189" text-anchor="middle">指名檔案 git add</text>
+<rect x="700" y="32" width="180" height="56" rx="4" fill="#e8251a"/><text x="790" y="55" text-anchor="middle" font-weight="700" fill="#fff">以 HEREDOC</text><text x="790" y="75" text-anchor="middle" font-weight="700" fill="#fff">寫訊息並 commit</text>
+<line x1="160" y1="122" x2="198" y2="122" stroke="currentColor" stroke-width="1.5" marker-end="url(#x1a)"/>
+<line x1="250" y1="152" x2="250" y2="194" stroke="currentColor" stroke-width="1.5" marker-end="url(#x1a)"/><text x="258" y="178" font-size="12">否</text>
+<line x1="300" y1="122" x2="330" y2="122" stroke="currentColor" stroke-width="1.5" marker-end="url(#x1a)"/><text x="315" y="114" text-anchor="middle" font-size="12">是</text>
+<polyline points="400,88 400,60 498,60" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#x1a)"/><text x="408" y="78" font-size="12">是</text>
+<polyline points="400,156 400,184 498,184" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#x1a)"/><text x="408" y="174" font-size="12">否</text>
+<line x1="670" y1="184" x2="698" y2="184" stroke="currentColor" stroke-width="1.5" marker-end="url(#x1a)"/>
+<line x1="670" y1="60" x2="698" y2="60" stroke="currentColor" stroke-width="1.5" marker-end="url(#x1a)"/>
+<line x1="790" y1="164" x2="790" y2="90" stroke="currentColor" stroke-width="1.5" marker-end="url(#x1a)"/>
+<text x="20" y="262" font-size="12">安全規則：不用 git add -A／git add .、不 --amend、不 --no-verify、不 push</text>
+</g></svg>

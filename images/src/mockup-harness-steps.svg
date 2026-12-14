@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" color="#0c0d0e" viewBox="0 0 900 210" role="img" aria-label="make-mockup-harness 的 7 個步驟">
+<defs><marker id="x5a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="currentColor"/></marker></defs>
+<g font-family="Inter,Noto Sans TC,sans-serif" font-size="13" fill="currentColor">
+<rect x="20" y="40" width="130" height="44" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="85" y="67" text-anchor="middle">1 Story Board</text>
+<rect x="175" y="40" width="130" height="44" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="240" y="67" text-anchor="middle">2 Design Brief</text>
+<rect x="330" y="40" width="150" height="44" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="405" y="60" text-anchor="middle">3 製作 mockup</text><text x="405" y="76" text-anchor="middle" font-size="12">發布成 artifact</text>
+<rect x="505" y="40" width="100" height="44" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="555" y="67" text-anchor="middle">4 凍結</text>
+<rect x="630" y="40" width="130" height="44" rx="4" fill="#e8251a"/><text x="695" y="67" text-anchor="middle" font-weight="700" fill="#fff">5 一致性檢核</text>
+<rect x="630" y="130" width="130" height="44" rx="4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="4 3"/><text x="695" y="150" text-anchor="middle">7 交接開發</text><text x="695" y="166" text-anchor="middle" font-size="12">選配</text>
+<rect x="790" y="130" width="100" height="44" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="840" y="157" text-anchor="middle">開發 repo</text>
+<text x="85" y="22" text-anchor="middle" font-size="12">需求</text><line x1="85" y1="26" x2="85" y2="38" stroke="currentColor" stroke-width="1.5" marker-end="url(#x5a)"/>
+<line x1="150" y1="62" x2="173" y2="62" stroke="currentColor" stroke-width="1.5" marker-end="url(#x5a)"/>
+<line x1="305" y1="62" x2="328" y2="62" stroke="currentColor" stroke-width="1.5" marker-end="url(#x5a)"/>
+<line x1="480" y1="62" x2="503" y2="62" stroke="currentColor" stroke-width="1.5" marker-end="url(#x5a)"/>
+<line x1="605" y1="62" x2="628" y2="62" stroke="currentColor" stroke-width="1.5" marker-end="url(#x5a)"/>
+<line x1="695" y1="84" x2="695" y2="128" stroke="currentColor" stroke-width="1.5" marker-end="url(#x5a)"/>
+<line x1="760" y1="152" x2="788" y2="152" stroke="currentColor" stroke-width="1.5" marker-end="url(#x5a)"/>
+<path d="M650 84 C650 112 85 112 85 86" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="5 3" marker-end="url(#x5a)"/>
+<text x="200" y="128" text-anchor="middle" font-size="12">6 回饋回寫、升版</text>
+<polyline points="840,174 840,194 360,194 360,108" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="5 3" marker-end="url(#x5a)"/>
+<text x="500" y="188" text-anchor="middle" font-size="12">開發完成後回寫 handback-to-sa.md</text>
+</g></svg>

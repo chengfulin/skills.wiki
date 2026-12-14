@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" color="#0c0d0e" viewBox="0 0 900 200" role="img" aria-label="shallow-to-deep 的演進">
+<defs><marker id="x2a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="currentColor"/></marker></defs>
+<g font-family="Inter,Noto Sans TC,sans-serif" font-size="13" fill="currentColor">
+<rect x="20" y="30" width="180" height="40" rx="4" fill="none" stroke="currentColor" stroke-dasharray="4 3"/><text x="110" y="55" text-anchor="middle">eli5（外部 plugin）</text>
+<rect x="20" y="110" width="180" height="40" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="110" y="135" text-anchor="middle">tech-mentor</text>
+<rect x="320" y="60" width="220" height="60" rx="4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="430" y="84" text-anchor="middle" font-weight="700">eli5-mentor</text><text x="430" y="104" text-anchor="middle" font-size="12">2026-10-27：以 Skill 工具呼叫兩者</text>
+<rect x="660" y="60" width="220" height="60" rx="4" fill="#e8251a"/>
+<text x="770" y="84" text-anchor="middle" font-weight="700" fill="#fff">shallow-to-deep</text><text x="770" y="104" text-anchor="middle" font-size="12" fill="#fff">要求原文內嵌，不再相依</text>
+<line x1="200" y1="50" x2="318" y2="78" stroke="currentColor" stroke-width="1.5" marker-end="url(#x2a)"/>
+<line x1="200" y1="130" x2="318" y2="102" stroke="currentColor" stroke-width="1.5" marker-end="url(#x2a)"/>
+<text x="260" y="96" text-anchor="middle" font-size="12">呼叫</text>
+<line x1="540" y1="90" x2="658" y2="90" stroke="currentColor" stroke-width="1.5" marker-end="url(#x2a)"/>
+<text x="600" y="82" text-anchor="middle" font-size="12">隔日改名</text>
+<text x="20" y="186" font-size="12">切斷相依後，上游改版（例如改產 PDF 或 Word）不再與片段契約衝突，也不影響檢核。</text>
+</g></svg>

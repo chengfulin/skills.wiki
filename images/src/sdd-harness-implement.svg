@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" color="#0c0d0e" viewBox="0 0 900 260" role="img" aria-label="sdd-harness 實作階段單一 user story 的閘門序列：影響邊界、實作、越界檢查、驗收、審查、commit">
+<defs><marker id="c6a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="currentColor"/></marker></defs>
+<g font-family="Inter,Noto Sans TC,sans-serif" font-size="12" fill="currentColor">
+<text x="20" y="22" font-weight="700" font-size="14">步驟 8 依序模式：每個 user story 都過這串閘門</text>
+<rect x="20" y="40" width="130" height="56" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="85" y="63" text-anchor="middle" font-weight="700">impact-analyzer</text><text x="85" y="81" text-anchor="middle">影響邊界</text>
+<rect x="170" y="40" width="130" height="56" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="235" y="63" text-anchor="middle" font-weight="700">implementer</text><text x="235" y="81" text-anchor="middle">限定邊界內實作</text>
+<rect x="320" y="40" width="120" height="56" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="380" y="63" text-anchor="middle" font-weight="700">主對話</text><text x="380" y="81" text-anchor="middle">越界檢查、勾 tasks</text>
+<rect x="460" y="40" width="130" height="56" rx="4" fill="#e8251a"/><text x="525" y="63" text-anchor="middle" font-weight="700" fill="#fff">feature-validator</text><text x="525" y="81" text-anchor="middle" fill="#fff">逐條驗收</text>
+<rect x="610" y="40" width="130" height="56" rx="4" fill="#e8251a"/><text x="675" y="63" text-anchor="middle" font-weight="700" fill="#fff">code-reviewer</text><text x="675" y="81" text-anchor="middle" fill="#fff">憲章＋漣漪</text>
+<rect x="760" y="40" width="120" height="56" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="820" y="63" text-anchor="middle" font-weight="700">commit</text><text x="820" y="81" text-anchor="middle">codegraph sync</text>
+<line x1="150" y1="68" x2="168" y2="68" stroke="currentColor" stroke-width="1.5" marker-end="url(#c6a)"/><line x1="300" y1="68" x2="318" y2="68" stroke="currentColor" stroke-width="1.5" marker-end="url(#c6a)"/><line x1="440" y1="68" x2="458" y2="68" stroke="currentColor" stroke-width="1.5" marker-end="url(#c6a)"/><line x1="590" y1="68" x2="608" y2="68" stroke="currentColor" stroke-width="1.5" marker-end="url(#c6a)"/><line x1="740" y1="68" x2="758" y2="68" stroke="currentColor" stroke-width="1.5" marker-end="url(#c6a)"/>
+<path d="M600 98 C600 130 235 130 235 100" fill="none" stroke="currentColor" stroke-dasharray="4 3" marker-end="url(#c6a)"/><text x="420" y="134" text-anchor="middle">否決 → 退回修正</text>
+<text x="20" y="172" font-weight="700" font-size="14">並行模式：一個波次（wave）</text>
+<rect x="20" y="186" width="200" height="30" rx="4" fill="none" stroke="currentColor"/><text x="120" y="206" text-anchor="middle">lane US1：T1 → T2（worktree）</text>
+<rect x="20" y="222" width="200" height="30" rx="4" fill="none" stroke="currentColor"/><text x="120" y="242" text-anchor="middle">lane US2：T3（worktree）</text>
+<line x1="220" y1="201" x2="298" y2="216" stroke="currentColor" marker-end="url(#c6a)"/><line x1="220" y1="237" x2="298" y2="224" stroke="currentColor" marker-end="url(#c6a)"/>
+<rect x="300" y="200" width="580" height="40" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="590" y="225" text-anchor="middle">合併 → 越界檢查 → 整合測試 → reviewer＋validator → 一個波次一個 commit</text>
+</g></svg>

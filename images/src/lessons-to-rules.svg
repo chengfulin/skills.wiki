@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" color="#0c0d0e" viewBox="0 0 900 200" role="img" aria-label="教訓升格流程：驗證實驗踩坑、記到 lessons 現行節、同類第二次出現後升格進 skill、條目搬到歸檔">
+<defs><marker id="c9a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="currentColor"/></marker></defs>
+<g font-family="Inter,Noto Sans TC,sans-serif" font-size="13" fill="currentColor">
+<rect x="20" y="60" width="160" height="56" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="100" y="84" text-anchor="middle" font-weight="700">回歸／E2E 驗證</text><text x="100" y="104" text-anchor="middle" font-size="12">拋棄式專案</text>
+<rect x="240" y="60" width="180" height="56" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="330" y="84" text-anchor="middle" font-weight="700">lessons.md 現行</text><text x="330" y="104" text-anchor="middle" font-size="12">L&lt;nn&gt;：只記通則</text>
+<rect x="490" y="60" width="180" height="56" rx="4" fill="#e8251a"/><text x="580" y="84" text-anchor="middle" font-weight="700" fill="#fff">升格進 skill</text><text x="580" y="104" text-anchor="middle" font-size="12" fill="#fff">寫進規則檔</text>
+<rect x="730" y="60" width="150" height="56" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="805" y="84" text-anchor="middle" font-weight="700">歸檔</text><text x="805" y="104" text-anchor="middle" font-size="12">標註升格落點</text>
+<line x1="180" y1="88" x2="238" y2="88" stroke="currentColor" stroke-width="1.5" marker-end="url(#c9a)"/><line x1="420" y1="88" x2="488" y2="88" stroke="currentColor" stroke-width="1.5" marker-end="url(#c9a)"/><line x1="670" y1="88" x2="728" y2="88" stroke="currentColor" stroke-width="1.5" marker-end="url(#c9a)"/>
+<text x="454" y="80" text-anchor="middle" font-size="12">第 2 次</text>
+<text x="20" y="160" font-size="12">例：sdd-harness 並行模式兩輪驗證找出 L7–L26，修正後才 merge（PR #20）。實驗對象的專案資訊不進 repo。</text>
+</g></svg>

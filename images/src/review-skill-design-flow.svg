@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" color="#0c0d0e" viewBox="0 0 900 190" role="img" aria-label="review-skill-design 的流程：每個對象平行派 reviewer，judge 重讀檔案裁決，只列 judge 確認的建議">
+<defs><marker id="c7a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="currentColor"/></marker></defs>
+<g font-family="Inter,Noto Sans TC,sans-serif" font-size="13" fill="currentColor">
+<rect x="20" y="60" width="150" height="60" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="95" y="86" text-anchor="middle" font-weight="700">主對話</text><text x="95" y="106" text-anchor="middle" font-size="12">解析目標、派工</text>
+<rect x="240" y="60" width="190" height="60" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="335" y="86" text-anchor="middle" font-weight="700">reviewer（opus）</text><text x="335" y="106" text-anchor="middle" font-size="12">量化＋read-back＋發現</text>
+<rect x="500" y="60" width="190" height="60" rx="4" fill="#e8251a"/><text x="595" y="86" text-anchor="middle" font-weight="700" fill="#fff">judge（opus）</text><text x="595" y="106" text-anchor="middle" font-size="12" fill="#fff">自己重讀、逐條裁決</text>
+<rect x="760" y="60" width="120" height="60" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="820" y="86" text-anchor="middle" font-weight="700">報告</text><text x="820" y="106" text-anchor="middle" font-size="12">只列確認項</text>
+<line x1="170" y1="90" x2="238" y2="90" stroke="currentColor" stroke-width="1.5" marker-end="url(#c7a)"/><line x1="430" y1="90" x2="498" y2="90" stroke="currentColor" stroke-width="1.5" marker-end="url(#c7a)"/><line x1="690" y1="90" x2="758" y2="90" stroke="currentColor" stroke-width="1.5" marker-end="url(#c7a)"/>
+<text x="464" y="82" text-anchor="middle" font-size="12">報告</text>
+<text x="20" y="160" font-size="12">每個檢核對象各一組 reviewer＋judge，平行執行；不一致的條目另列給使用者裁決。</text>
+</g></svg>

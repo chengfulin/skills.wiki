@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" color="#0c0d0e" viewBox="0 0 900 250" role="img" aria-label="單發型 skill 只有 SKILL.md；harness 型 skill 由 SKILL.md 指揮 subagent、按需讀 references、以 scripts 做機械檢查">
+<defs><marker id="c1a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="currentColor"/></marker></defs>
+<g font-family="Inter,Noto Sans TC,sans-serif" font-size="13" fill="currentColor">
+<text x="20" y="24" font-weight="700" font-size="15">單發型（tech-mentor、git-commit）</text>
+<rect x="20" y="40" width="250" height="80" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="36" y="64" font-weight="700">SKILL.md</text>
+<text x="36" y="86">frontmatter：name／description</text>
+<text x="36" y="106">正文：一段 prompt＋$ARGUMENTS</text>
+<text x="20" y="160" fill="currentColor">tech-mentor 的 SKILL.md 只有 11 行</text>
+<text x="20" y="180">git-commit 另附兩份格式規則 .md</text>
+<text x="340" y="24" font-weight="700" font-size="15">orchestrator 型（make-mockup-harness、sdd-harness）</text>
+<rect x="340" y="40" width="200" height="80" rx="4" fill="#e8251a" stroke="none"/>
+<text x="356" y="64" font-weight="700" fill="#fff">SKILL.md</text>
+<text x="356" y="86" fill="#fff">主對話＝指揮者</text>
+<text x="356" y="106" fill="#fff">步驟、閘門、續跑</text>
+<rect x="640" y="30" width="240" height="44" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="656" y="50" font-weight="700">agents/*.md</text><text x="656" y="66" font-size="12">獨立 context 的 subagent</text>
+<rect x="640" y="94" width="240" height="44" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="656" y="114" font-weight="700">references/*.md</text><text x="656" y="130" font-size="12">按需讀，不一次全讀</text>
+<rect x="640" y="158" width="240" height="44" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="656" y="178" font-weight="700">scripts/*.sh, *.py</text><text x="656" y="194" font-size="12">偵測階段、安裝、機械檢查</text>
+<line x1="540" y1="60" x2="638" y2="52" stroke="currentColor" stroke-width="1.5" marker-end="url(#c1a)"/><text x="560" y="48" font-size="12">派工</text>
+<line x1="540" y1="90" x2="638" y2="114" stroke="currentColor" stroke-width="1.5" marker-end="url(#c1a)"/><text x="572" y="96" font-size="12">Read</text>
+<line x1="500" y1="120" x2="638" y2="180" stroke="currentColor" stroke-width="1.5" marker-end="url(#c1a)"/><text x="540" y="168" font-size="12">Bash</text>
+<rect x="340" y="200" width="200" height="40" rx="4" fill="none" stroke="currentColor" stroke-dasharray="4 3"/>
+<text x="440" y="225" text-anchor="middle">狀態檔（.json）＝可續跑</text>
+<line x1="440" y1="120" x2="440" y2="198" stroke="currentColor" stroke-width="1.5" marker-end="url(#c1a)"/>
+</g></svg>

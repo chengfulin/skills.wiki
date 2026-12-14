@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" color="#0c0d0e" viewBox="0 0 900 200" role="img" aria-label="三個寫作 skill 的來源與改寫方向">
+<defs><marker id="c4a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="currentColor"/></marker></defs>
+<g font-family="Inter,Noto Sans TC,sans-serif" font-size="13" fill="currentColor">
+<text x="20" y="20" font-weight="700">外部來源</text><text x="560" y="20" font-weight="700">本 repo 的 skill</text>
+<rect x="20" y="34" width="260" height="40" rx="4" fill="none" stroke="currentColor" stroke-dasharray="4 3"/><text x="150" y="59" text-anchor="middle">Angular Commit Message Guideline</text>
+<rect x="20" y="104" width="260" height="40" rx="4" fill="none" stroke="currentColor" stroke-dasharray="4 3"/><text x="150" y="129" text-anchor="middle">eli5（Claude Community plugin）</text>
+<rect x="560" y="34" width="180" height="40" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="650" y="59" text-anchor="middle" font-weight="700">git-commit</text>
+<rect x="560" y="94" width="180" height="40" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="650" y="119" text-anchor="middle" font-weight="700">tech-mentor</text>
+<rect x="560" y="150" width="180" height="40" rx="4" fill="#e8251a"/><text x="650" y="175" text-anchor="middle" font-weight="700" fill="#fff">shallow-to-deep</text>
+<line x1="280" y1="54" x2="558" y2="54" stroke="currentColor" stroke-width="1.5" marker-end="url(#c4a)"/><text x="420" y="46" text-anchor="middle" font-size="12">＋繁中、安全規則、拆 commit</text>
+<line x1="280" y1="120" x2="558" y2="114" stroke="currentColor" stroke-width="1.5" marker-end="url(#c4a)"/><text x="420" y="108" text-anchor="middle" font-size="12">五歲小孩 → 資深帶 junior</text>
+<line x1="280" y1="132" x2="558" y2="164" stroke="currentColor" stroke-width="1.5" marker-end="url(#c4a)"/>
+<line x1="650" y1="134" x2="650" y2="148" stroke="currentColor" stroke-width="1.5" marker-end="url(#c4a)"/>
+<text x="420" y="170" text-anchor="middle" font-size="12">兩者要求內嵌，合成一頁</text>
+</g></svg>
