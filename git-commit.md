@@ -23,17 +23,7 @@
 
 ## 流程
 
-```mermaid
-flowchart TB
-  s[git status／diff／log -n 10] --> e{有變更?}
-  e -- 否 --> n[告知沒有可 commit 的內容]
-  e -- 是 --> st{已有 staged?}
-  st -- 是 --> c1[只 commit staged 的部分]
-  st -- 否 --> g[自行分組：不相關的拆開、相關的合一]
-  g --> a[指名檔案 git add]
-  a --> w[以 HEREDOC 寫訊息並 commit]
-  c1 --> w
-```
+[[images/git-commit-flow.png|git-commit 執行流程]]
 
 ## 設計重點
 

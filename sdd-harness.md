@@ -8,15 +8,7 @@
 以 [GitHub spec-kit](https://github.com/github/spec-kit) 執行 **Spec-Driven Development（SDD）** 全流程的 orchestrator：
 全程遵循專案憲章（預設來自 [[sdd-baseline]]），六個獨立 subagent 把關，每階段 commit，可續跑；已完成 feature 之後的小範圍修正走精簡的變更流程。
 
-```mermaid
-flowchart TB
-  s0[0 前置檢查／0b 續跑偵測] --> s1[1 specify init＋auto-commit]
-  s1 --> s2[2 憲章] --> s3["3 規格 → 導覽簡報 review"]
-  s3 --> s4["4 釐清：spec-clarifier"] --> s5["5 計畫：技術選型"] --> s6[6 任務]
-  s6 --> s7["7 一致性分析：spec-clarifier"] --> s8[["8 實作：impact → implement → validate → review"]]
-  s8 -.規劃不可行.-> s8R["8R 重規劃（roll forward，重跑 4–7）"]
-  s8 -.完成後的小修正.-> s9[9 變更流程]
-```
+[[images/sdd-harness-steps.png|sdd-harness 的 10 個步驟]]
 
 ## 設計來源
 

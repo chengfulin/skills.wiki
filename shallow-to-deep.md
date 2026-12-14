@@ -15,29 +15,14 @@
 
 ## 設計來源與演進
 
-```mermaid
-flowchart LR
-  E[eli5 plugin] --> M
-  T[tech-mentor] --> M
-  M["eli5-mentor（2026-10-27）<br/>以 Skill 工具呼叫兩者"] -->|"隔日：要求內嵌、去除相依、改名"| S[shallow-to-deep]
-```
+[[images/shallow-to-deep-evolution.png|從 eli5-mentor 到 shallow-to-deep 的演進]]
 
 原本以 Skill 工具呼叫兩個上游 skill。問題是上游一改版（例如改產 PDF 或 Word），就會與本 skill 的**片段契約**衝突。
 改為把兩者的寫作要求原文內嵌進 SKILL.md 後，上游改版不影響本 skill 的產出與檢核，名稱也改為描述用途的 `shallow-to-deep`。
 
 ## 產製流程
 
-```mermaid
-flowchart LR
-  F[事實筆記＋比喻對照表] --> P1[subagent：第一部片段]
-  F --> P2[subagent：第二部片段]
-  P1 --> J[套 assets/shell.html 合併]
-  P2 --> J
-  J --> C[assets/check.py 靜態檢核]
-  C --> V[內容驗證 subagent<br/>回原始來源核對]
-  V --> X[assets/snapshot.py<br/>headless Chrome 截圖]
-  X --> Pub[發布]
-```
+[[images/shallow-to-deep-pipeline.png|shallow-to-deep 的產製流程]]
 
 ## 片段契約（重點）
 

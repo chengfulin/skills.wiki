@@ -7,13 +7,7 @@
 
 以 orchestrator 帶 SA 從客戶／PM 的需求走到**可迭代的互動 Mockup**，每個版本的需求變更與畫面異動都有紀錄可追：
 
-```mermaid
-flowchart LR
-  r[需求] --> s1[1 Story Board] --> s2[2 Design Brief] --> s3["3 製作 mockup（artifact）"] --> s4[4 凍結] --> s5[[5 一致性檢核]]
-  s5 -.-> s6[6 回饋回寫、升版] -.-> s1
-  s5 --> s7["7 交接開發（選配）"] --> dev[開發 repo]
-  dev -.->|handback-to-sa.md| s6
-```
+[[images/mockup-harness-steps.png|make-mockup-harness 的 7 個步驟]]
 
 ## 設計來源與演進
 

@@ -17,13 +17,7 @@
 個人維護的憲章基線 repo（`chengfulin/sdd-baseline`，private）的**副本**，放在 `references/baseline/`。
 原本「要套哪一級憲章」只能在 sdd-harness 步驟 2 臨場判斷，2026-10-19 抽出成獨立 skill，讓決策可以先做、可以重用。
 
-```mermaid
-flowchart LR
-  R[(sdd-baseline 憲章 repo)] -->|sync-baseline.sh| B[references/baseline/<br/>＋ manifest.json]
-  B -->|decide| D[SDD 導入決策摘要]
-  D -->|貼進啟動 prompt| H[sdd-harness 步驟 2]
-  B -->|copy-baseline.sh 複製| P[目標專案 .specify/memory/baseline/]
-```
+[[images/sdd-baseline-flow.png|憲章基線副本的資料流]]
 
 ## 設計重點
 

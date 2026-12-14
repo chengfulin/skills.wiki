@@ -16,13 +16,7 @@
 
 自行設計，**由下游需求倒推**：下游是 Design Brief 與互動 Mockup，所以每一條內容都要回答「這會變成哪個畫面、什麼狀態、哪個角色看得到」。
 
-```mermaid
-flowchart LR
-  R[PM／客戶需求] --> SB[Story Board]
-  SB -->|US-nn 引用| B[Design Brief]
-  B --> M[互動 Mockup]
-  SB -->|版本號對齊| V[mockups/vN]
-```
+[[images/storyboard-context.png|Story Board 的上下游]]
 
 ## 設計重點
 
